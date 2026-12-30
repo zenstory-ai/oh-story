@@ -158,7 +158,8 @@ function normalizeDocument(input, quoteMode, whitelist) {
       continue;
     }
 
-    const openingFence = parseOpeningFence(line);
+    // 跨行 HTML 注释内的围栏只是注释文字，不能改变代码块状态。
+    const openingFence = commentOpen ? null : parseOpeningFence(line);
     if (openingFence) {
       fence = openingFence;
       outputLines.push(line + ending);

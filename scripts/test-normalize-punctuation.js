@@ -121,6 +121,22 @@ try {
   assert(markerNormalized.includes("<!-- 行内备注 -->"), "行内注释必须原样保留");
   assert(markerNormalized.includes("正文……继续。"), "注释外的非标省略号仍要归一化");
 
+  // 注释内的围栏字面量不能吞掉注释后的正文；真正的围栏仍必须保护。
+  for (const delimiter of ["```", "~~~"]) {
+    const commentFence = path.join(tmpDir, delimiter[0] === "`" ? "comment-backticks.md" : "comment-tildes.md");
+    const comment = ["<!--", delimiter + "text", "注释...原样--保留。", "-->"];
+    const realFence = [delimiter + "text", "代码...原样--保留。", delimiter];
+    fs.writeFileSync(commentFence, [...comment, "正文...继续。", "---", ...realFence, "结尾—继续。", ""].join("\n"), "utf8");
+    const check = run(["--check", commentFence]);
+    assert.strictEqual(check.status, 1, check.stdout + check.stderr);
+    assert.doesNotMatch(check.stdout, /html-comment-unclosed/, "a closed comment is not unclosed");
+    assert.match(check.stdout, /:5:3: ellipsis/, "prose after the comment must be checked");
+    assert.match(check.stdout, /:6:1: markdown-divider/, "body divider after the comment must be checked");
+    assert.strictEqual(run([commentFence]).status, 0);
+    assert.strictEqual(fs.readFileSync(commentFence, "utf8"), [...comment, "正文……继续。", ...realFence, "结尾——继续。", ""].join("\n"));
+    assert.strictEqual(run(["--check", commentFence]).status, 0);
+  }
+
   // 未闭合注释不是“从这里到 EOF 都合法豁免”：必须具名报错，后续正文仍参与检查/归一化。
   // 否则一个误写的 `<!--` 会让整篇的非标省略号 / `---` 在 --check 下静默 exit 0。
   const unclosedComment = path.join(tmpDir, "unclosed-comment.md");
