@@ -12,6 +12,10 @@ compare 链接；小节名使用 Keep a Changelog 的六个英文类别（`Added
 
 ## [Unreleased]
 
+### Fixed
+
+- **ClawHub 的 `story` 安装说明改为指向当前版本的配套技能**。0.14.1 的说明仍让人安装旧版 `story-long-write`、`story-setup` 与 `story-short-write`，现分别改为 1.2.50、1.2.54、1.2.63；`story` 包版本为 1.0.92。从 GitHub 或 `npx skills` 安装的不受影响。
+
 ## [0.14.1] - 2026-12-29
 
 本版完成了全部 58 份主流短篇与长篇题材包的实证升级，并修复了本地 Dashboard 切稿与保存时的草稿保护与 UTF-8 编码校验问题。已有书稿、设定、大纲和追踪记录无需迁移；如希望把新版长篇题材包同步到既有项目的部署副本，更新技能包后在项目根目录重跑一次 `/story-setup`（Codex 用 `$story-setup`）即可。
