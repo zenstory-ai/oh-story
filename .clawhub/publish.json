@@ -55,7 +55,7 @@
         "**/*"
       ],
       "maintainer": "worldwonderer",
-      "packageDigest": "b47f45eda9537c0fc453d95e64dc1423f2505ed35fc64e319b0177cc653730fb",
+      "packageDigest": "ce1ba9daedae2b3f7c5f0043a283fe0b631f75e169c08e098028ef014572e3cf",
       "path": "skills/story",
       "publisher": "worldwonderer",
       "rebuildOn": [],
@@ -70,9 +70,9 @@
         "skill:worldwonderer/story-import@1.0.67",
         "skill:worldwonderer/story-long-analyze@1.1.61",
         "skill:worldwonderer/story-long-scan@1.1.37",
-        "skill:worldwonderer/story-long-write@1.2.55",
+        "skill:worldwonderer/story-long-write@1.2.56",
         "skill:worldwonderer/story-review@1.1.82",
-        "skill:worldwonderer/story-setup@1.2.59",
+        "skill:worldwonderer/story-setup@1.2.60",
         "skill:worldwonderer/story-short-analyze@1.1.47",
         "skill:worldwonderer/story-short-scan@1.1.32",
         "skill:worldwonderer/story-short-write@1.2.63"
@@ -85,7 +85,7 @@
         "chinese",
         "storytelling"
       ],
-      "version": "1.0.97"
+      "version": "1.0.98"
     },
     {
       "catalogMigration": true,
@@ -278,7 +278,7 @@
         "**/*"
       ],
       "maintainer": "worldwonderer",
-      "packageDigest": "dc822cb5d749a79ccb009db259a699bc848cae66e10cfb9d8916fb028d5002da",
+      "packageDigest": "bb31805788ca7a22af16218efd8127f57c1a708c76c16219a54bb11173583a9f",
       "path": "skills/story-long-write",
       "publisher": "worldwonderer",
       "rebuildOn": [],
@@ -297,7 +297,7 @@
         "chinese",
         "storytelling"
       ],
-      "version": "1.2.55"
+      "version": "1.2.56"
     },
     {
       "catalogMigration": true,
@@ -348,7 +348,7 @@
         "**/*"
       ],
       "maintainer": "worldwonderer",
-      "packageDigest": "4e8efb1e2c78490741a1d4563aa79a689b1a553af7f03f8232abfb7ebbd40590",
+      "packageDigest": "e7410b215201123d8e27c9775c734e75ea14909bc1425b53de3a52da831c94d5",
       "path": "skills/story-setup",
       "publisher": "worldwonderer",
       "rebuildOn": [],
@@ -367,7 +367,7 @@
         "chinese",
         "storytelling"
       ],
-      "version": "1.2.59"
+      "version": "1.2.60"
     },
     {
       "catalogMigration": true,
