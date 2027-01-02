@@ -2,7 +2,7 @@
 
 ## 当前版本
 
-助手版本 51（v0.14.0）。已有项目更新技能包后，在项目根重跑 `/story-setup`（Codex 用 `$story-setup`，Antigravity 用 `/skills` 或直接点名），再新开会话。
+助手版本 51（v0.14.1）。已有项目更新技能包后，在项目根重跑 `/story-setup`（Codex 用 `$story-setup`，Antigravity 用 `/skills` 或直接点名），再新开会话。
 
 - `setup_skill_version: 1.3.19`
 - `agents_version: 51`
@@ -16,6 +16,10 @@
 3. 新开会话，让新的助手和 hook 生效；Codex 提示要信任 hook 时，在 `/hooks` 里信任一下。
 4. 正在写的长篇：确认每本书有 `追踪/_tracking-state.json`。没有就按下方「追踪模型迁移」重建，否则写下一章会被拦。
 5. 拆文成果或细纲不满足当前格式时，按检查提示定点补齐，不因单项缺口整本重拆。
+
+## v0.14.1 的改动（助手版本 51）
+
+本版升级了 58 份短篇与长篇题材包并加强了本地 Dashboard 草稿与编码保护，`agents_version`（仍为 51）与书稿、设定、大纲、追踪记录格式均未变化。已有项目无需迁移；只有希望同步更新长篇题材包部署副本时，才需在更新技能包后重跑一次 `/story-setup`（Codex 用 `$story-setup`）。
 
 ## v0.14.0 的改动（助手版本 51）
 

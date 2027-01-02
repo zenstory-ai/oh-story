@@ -72,6 +72,7 @@ body:
         - story-short-scan
         - story-deslop
         - story-review
+        - story-publish
         - story-cover
         - browser-cdp
         - 其他

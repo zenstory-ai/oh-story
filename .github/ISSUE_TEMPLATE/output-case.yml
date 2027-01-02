@@ -59,6 +59,7 @@ body:
         - story-import
         - story-long-analyze
         - story-short-analyze
+        - story-publish
         - 其他
     validations:
       required: true

@@ -16,9 +16,13 @@ compare 链接；小节名使用 Keep a Changelog 的六个英文类别（`Added
 
 - **新增按需调用的故事原型图谱召回脚本 `archetype-recall.js`**。`story-long-write` 与 `story-short-write` 支持在无对标开书、列卷纲细纲及中段卡文时，按流派赛道、故事背景、推进阶段、章节段（`1-3`、`4-15`、`16-50`、`51-100`）与冲突关键词按需拉取脱敏原型卡（含连环套路、不同写法与常搭后续桥段），自动写入本地缓存并在离线无缓存时静默回退本地流派包，不增加常规写作会话的静态上下文体积。
 
+### Changed
+
+- **同步升级指南、文档边界与分发清单**。`skills/story-setup/UPGRADING.md` 补齐 `v0.14.1` 升级说明，去 AI 味说明与写作者指南对齐单场局部因果断层及审稿分工边界，中英文知识库与源码发布文档修正技能归属和中央工作流固定引用，Issue 模板补充 `story-publish` 选项，并在 `.clawhub/publish.json` 中为 `story-short-analyze` 补齐 `bin:node` 运行时依赖声明。
+
 ### Fixed
 
-- **ClawHub 的 `story` 安装说明改为指向当前版本的配套技能**。0.14.1 的说明仍让人安装旧版 `story-long-write`、`story-setup` 与 `story-short-write`，现分别改为 1.2.50、1.2.54、1.2.63；`story` 包版本为 1.0.92。从 GitHub 或 `npx skills` 安装的不受影响。
+- **ClawHub 的 `story` 安装说明改为随技能更新同步指向当前配套版本**。修复 0.14.1 中 `story` 的 `runtimeDependsOn` 仍指向旧版 `story-long-write`、`story-setup` 与 `story-short-write` 的问题，确保生成的安装说明与清单内各配套技能当前版本一致。从 GitHub 或 `npx skills` 安装的不受影响。
 
 ## [0.14.1] - 2026-12-29
 

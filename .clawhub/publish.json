@@ -55,7 +55,7 @@
         "**/*"
       ],
       "maintainer": "worldwonderer",
-      "packageDigest": "40571095675af8b7b509348325cbebfe9beff4c7379ea14b8c98ac43fb07ec0f",
+      "packageDigest": "3a4c112dca3b933ca4252c7b2ef62b3867d72cc457c8f2af8041094281aa0a68",
       "path": "skills/story",
       "publisher": "worldwonderer",
       "rebuildOn": [],
@@ -72,8 +72,8 @@
         "skill:worldwonderer/story-long-scan@1.1.37",
         "skill:worldwonderer/story-long-write@1.2.59",
         "skill:worldwonderer/story-review@1.1.82",
-        "skill:worldwonderer/story-setup@1.2.63",
-        "skill:worldwonderer/story-short-analyze@1.1.47",
+        "skill:worldwonderer/story-setup@1.2.64",
+        "skill:worldwonderer/story-short-analyze@1.1.48",
         "skill:worldwonderer/story-short-scan@1.1.32",
         "skill:worldwonderer/story-short-write@1.2.64"
       ],
@@ -85,7 +85,7 @@
         "chinese",
         "storytelling"
       ],
-      "version": "1.0.101"
+      "version": "1.0.102"
     },
     {
       "catalogMigration": true,
@@ -348,7 +348,7 @@
         "**/*"
       ],
       "maintainer": "worldwonderer",
-      "packageDigest": "2d62cd0c2e31829edb428846fe7096646407153f1492cd395139b0677490fcf3",
+      "packageDigest": "b2ba15f0cdb4f09771468985d333378c54341ed673ae6c5be5eea7fb574023a9",
       "path": "skills/story-setup",
       "publisher": "worldwonderer",
       "rebuildOn": [],
@@ -367,7 +367,7 @@
         "chinese",
         "storytelling"
       ],
-      "version": "1.2.63"
+      "version": "1.2.64"
     },
     {
       "catalogMigration": true,
@@ -391,7 +391,9 @@
         "evidence": ".clawhub/README.md#rights",
         "status": "permission-recorded"
       },
-      "runtimeDependsOn": [],
+      "runtimeDependsOn": [
+        "bin:node"
+      ],
       "slug": "story-short-analyze",
       "supportedRuntimes": [],
       "topics": [
@@ -400,7 +402,7 @@
         "chinese",
         "storytelling"
       ],
-      "version": "1.1.47"
+      "version": "1.1.48"
     },
     {
       "catalogMigration": true,
