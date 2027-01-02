@@ -82,8 +82,8 @@
     },
     {
       "path": "skills/story-long-write/references/benchmark-recall.md",
-      "budget": 1850,
-      "why": "长篇对标发现、写前召回与原文切片强制注入（合并原 benchmark-recall/cross-book-recall）。"
+      "budget": 2100,
+      "why": "长篇对标发现、写前召回与原文切片强制注入（合并原 benchmark-recall/cross-book-recall；2027-01-02 新增按需调用 archetype-recall.js 故事原型图谱说明，显式 +250，仅对标/查原型分支加载）。"
     },
     {
       "path": "skills/story-long-write/references/agent-calls.md",

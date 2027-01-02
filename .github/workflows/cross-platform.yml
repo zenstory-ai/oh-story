@@ -85,7 +85,7 @@ jobs:
       - name: Native Node detector & contract tests (Linux full)
         if: matrix.os == 'ubuntu-latest'
         run: |
-          node --test scripts/test-ai-patterns.mjs scripts/test-degeneration.mjs scripts/test-outline-copy.mjs
+          node --test scripts/test-ai-patterns.mjs scripts/test-degeneration.mjs scripts/test-outline-copy.mjs scripts/test-archetype-recall.mjs
           node --test tests/pipeline-analyze-write.test.mjs
           node scripts/test-phase2-contract.js
           node scripts/test-delivery-contract.js
@@ -95,6 +95,7 @@ jobs:
       - name: Native Node cross-platform tests (Windows/macOS)
         if: matrix.os != 'ubuntu-latest'
         run: |
+          node --test scripts/test-archetype-recall.mjs
           node scripts/test-delivery-contract.js
           node scripts/test-normalize-punctuation.js
           node scripts/test-scan-runtime.js

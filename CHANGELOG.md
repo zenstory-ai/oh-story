@@ -12,6 +12,10 @@ compare 链接；小节名使用 Keep a Changelog 的六个英文类别（`Added
 
 ## [Unreleased]
 
+### Added
+
+- **新增按需调用的故事原型图谱召回脚本 `archetype-recall.js`**。`story-long-write` 与 `story-short-write` 支持在无对标开书、列卷纲细纲及中段卡文时，按流派赛道、故事背景、推进阶段、章节段（`1-3`、`4-15`、`16-50`、`51-100`）与冲突关键词按需拉取脱敏原型卡（含连环套路、不同写法与常搭后续桥段），自动写入本地缓存并在离线无缓存时静默回退本地流派包，不增加常规写作会话的静态上下文体积。
+
 ### Fixed
 
 - **ClawHub 的 `story` 安装说明改为指向当前版本的配套技能**。0.14.1 的说明仍让人安装旧版 `story-long-write`、`story-setup` 与 `story-short-write`，现分别改为 1.2.50、1.2.54、1.2.63；`story` 包版本为 1.0.92。从 GitHub 或 `npx skills` 安装的不受影响。

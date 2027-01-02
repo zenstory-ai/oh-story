@@ -111,6 +111,13 @@
       "targets": [
         "skills/story-import/scripts/outline_view.js"
       ]
+    },
+    {
+      "name": "story-archetype-recall",
+      "source": "skills/story-long-write/scripts/archetype-recall.js",
+      "targets": [
+        "skills/story-short-write/scripts/archetype-recall.js"
+      ]
     }
   ]
 }
